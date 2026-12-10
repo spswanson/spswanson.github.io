@@ -1,0 +1,12 @@
+---
+title: "Resume"
+
+{{< pdf file="assets/Seirra_Swanson_Resume.pdf" width="100%" height="600px" download-link="true" >}}
+
+  template: jolla
+  links:
+    - icon: file-earmark-pdf
+      text: Resume
+      href: Seirra_Swanson_Resume.pdf
+---
+

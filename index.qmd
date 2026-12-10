@@ -1,11 +1,24 @@
 ---
 title: "Seirra Swanson"
+about:
+  template: jolla
+  image: images/avatar.jpeg
+  links:
+  - icon: github
+    text: Github
+    href: https://github.com/spswanson
+  - icon: linkedin
+    text: LinkedIn
+    href: https://www.linkedin.com/in/seirrapswanson/
+  
+    
+   
 ---
 
-This is a Quarto website.
+Professional Science Masters Student in Ecosystem Science and Sustainability 
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Sustainability Coordinator at Leapin' Lizard Labels
 
-```{r}
-1 + 1
-```
+
+
+

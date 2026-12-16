@@ -6,7 +6,7 @@ format:
     css: styles.css
 ---
 
-## Core Strengths 
+## Core Strengths
 
 - **Carbon Accounting**: Scope 1, 2, and 3 inventories following the GHG Protocol, including unit conversions and CO2 equivalencies
 
@@ -21,3 +21,9 @@ format:
 <iframe src="Seirra_Swanson_Resume.pdf" width="100%" height="800px">
 
 </iframe>
+
+## Certifications
+
+![](images/terra.png)
+
+![](images/Carbon Management Certificate Image.png)

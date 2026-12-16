@@ -26,7 +26,7 @@ format:
 [Net Zero by 2050]{.interest-pill}
 [Reducing Plastic Packaging]{.interest-pill}
 [Material Assessments of all Products]{.interest-pill}
-[Living Wages for Employees]{.interest-pill}
+[Carbon Neutral Shipping]{.interest-pill}
 [Stakeholder Engagement]{.interest-pill}
 
 <iframe src="SustainabilityReportSmall.pdf" width="100%" height="800px">

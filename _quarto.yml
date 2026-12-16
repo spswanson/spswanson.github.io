@@ -20,7 +20,7 @@ website:
 
   page-footer:
     background: "#1f4e3d"
-    left: "Published 2026, Seirra Swanson"
+    left: "Published December 2026, Seirra Swanson"
     right: "This website is built with {{< fa heart title = \"a heart\" >}}, [{{< fa brands github title=\"GitHub octocat logo\" >}}](https://github.com/spswanson){target=_blank}, [{{< fa brands r-project title=\"R Project\" >}}](https://www.r-project.org/about.html){target=_blank} and [Quarto](https://quarto.org/){target=_blank}"
 
 format:

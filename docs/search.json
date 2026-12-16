@@ -4,14 +4,14 @@
     "href": "index.html",
     "title": "Seirra Swanson",
     "section": "",
-    "text": "Professional Science Masters Student in Ecosystem Science and Sustainability\nSustainability Coordinator at Leapin’ Lizard Labels"
+    "text": "Professional Science Masters Student | Ecosystem Science and Sustainability\nSustainability Coordinator | Leapin’ Lizard Labels"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "Seirra Swanson",
     "section": "",
-    "text": "About Me\nAs a steward of the environment and a data driven Sustainability Strategy Manager and Ecosystem Science and Sustainability student I work towards turning complex data for Greenhouse Gases, Life cycle Analysis and ESG into insights for businesses to achieve sustainable goals. I combine triple bottom line business insights with quantitative environmental impacts, to set baselines and achieve real goals.\nI have hands on experience in carbon accounting and sustainable business standards such as the B-Corp V2 standards. I am always looking for opportunities to grow my knowledge in corporate sustainability and environmental policies.\nMy core competencies are as follows:\n\nCarbon accounting and data management and analysis\nCommunication of technical information to a variety of stakeholders\nEnsuring sustainability standard compliance through auditing and reporting\n\n\n\nEducation\nColorado State University, Fort Collins CO | PSM Ecosystem Science and Sustainability | August 2026 - May 2028\nColorado State University, Fort Collins CO | Carbon Management Graduate Certificate | August 2025 - May 2026\nColorado State University, Fort Collins CO | Bachelors of Fine Art, Electronic Art | August 2017 - May 2021"
+    "text": "As a steward of the environment and a data driven Sustainability Strategy Manager and Ecosystem Science and Sustainability student I work towards turning complex data for Greenhouse Gases, Life cycle Analysis and ESG into insights for businesses to achieve sustainable goals. I combine triple bottom line business insights with quantitative environmental impacts, to set baselines and achieve real goals.\nI have hands on experience in carbon accounting and sustainable business standards such as the B-Corp V2 standards. I am always looking for opportunities to grow my knowledge in corporate sustainability and environmental policies.\n\nCurrently: Working at Leapin’ Lizard Labels in Fort Collins, where I lead greenhouse gas inventories, emissions reduction planning, and sustainability reporting, while completing my graduate degree."
   },
   {
     "objectID": "Blog.html",
@@ -25,6 +25,132 @@
     "href": "Resume.html",
     "title": "Resume",
     "section": "",
-    "text": "Download PDF"
+    "text": "Carbon Accounting: Scope 1, 2, and 3 inventories following the GHG Protocol, including unit conversions and CO2 equivalencies\nLife Cycle Analysis: ISO 14040 studies using OpenLCA and the ecoinvent database\nData Management and Analysis: Organizing and auditing data from many sources in Excel, Google Sheets, and R\nCompliance and Standards: Auditing operations against B Corp and Colorado Green Business Network requirements\nCommunication: Translating technical findings into clear, actionable insights for teams, clients, and the public"
+  },
+  {
+    "objectID": "Projects.html#r-class-projects",
+    "href": "Projects.html#r-class-projects",
+    "title": "Projects",
+    "section": "R Class Projects",
+    "text": "R Class Projects\nProject One Details: Use anything you’ve learned today, in previous lessons and additional resources (if you want) to make two plots. One ‘good plot’ and one ‘bad plot’. Essentially you will first make a good plot, and then break all the rules of data viz and ruin it. For the bad map you must specify two things that are wrong with it (e.g., it is not color-blind friendly, jumbled labels, wrong plot for the job, poor legend or axis descriptions, etc.) Be as ‘poorly’ creative as you want! \nGood Plot\nggplot(data = penguins, aes(x = species, y = flipper_length_mm)) + geom_boxplot(aes(color = species), width = 0.3) + geom_jitter(aes(color = species)) + labs(title = “Penguins Species and Flipper Length”, x = “Species”, y = “Flipper Length (mm)”) + theme_stata()\n\nBad Plot\nimg &lt;- jpeg::readJPEG(\"ClownCat.jpg\")\npenguins$cat &lt;- factor(penguins$species, labels = c(\"toast\", \"pop\", \"lil_bub\"))\nggplot(penguins, aes(body_mass_g, flipper_length_mm)) +\n  background_image(img) +\n geom_cat(aes(cat = cat), size = 1.24) +\n  labs(title = \"YIKES IN THE YARD IT'S CATS\", x = \"Heckin' Cats\", y = \"More Cats\") +\n  theme(plot.title = element_text(face = \"bold\", size = 20, color = \"red\"), axis.title.x = element_text(face = \"italic\", color = \"orange\"), axis.title.y = element_text(face = \"italic\", color = \"purple\"))"
+  },
+  {
+    "objectID": "Projects.html",
+    "href": "Projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Carbon Reduction 50% by 2030: Leapin’ Lizard labels in accordance to the Paris Agreement goals is committed to net zero by 2050 with a 50% reduction by 2030.\n\n\nNet Zero shipping for all UPS shipments\n\nDownstream transportation and distribution accounted for 764.593 mt CO2e in 2025\nWe anticipate this change will reduce downstream emissions by 15% to 20%\n\n\n\n\n\nReport Highlights ::: {.interests-container}\nNet Zero by 2050 Reducing Plastic Packaging Material Assessments of all Products Living Wages for Employees Stakeholder Engagement"
+  },
+  {
+    "objectID": "Projects.html#leapin-lizard-labels-projects",
+    "href": "Projects.html#leapin-lizard-labels-projects",
+    "title": "Projects",
+    "section": "",
+    "text": "Carbon Reduction 50% by 2030: Leapin’ Lizard labels in accordance to the Paris Agreement goals is committed to net zero by 2050 with a 50% reduction by 2030.\n\n\nNet Zero shipping for all UPS shipments\n\nDownstream transportation and distribution accounted for 764.593 mt CO2e in 2025\nWe anticipate this change will reduce downstream emissions by 15% to 20%\n\n\n\n\n\nReport Highlights ::: {.interests-container}\nNet Zero by 2050 Reducing Plastic Packaging Material Assessments of all Products Living Wages for Employees Stakeholder Engagement"
+  },
+  {
+    "objectID": "Projects.html#fun-intro-to-r-class-projects",
+    "href": "Projects.html#fun-intro-to-r-class-projects",
+    "title": "Projects",
+    "section": "Fun Intro to R Class Projects",
+    "text": "Fun Intro to R Class Projects\n\nGood Plot Bad Plot Details: Use anything you’ve learned today, in previous lessons and additional resources (if you want) to make two plots. One ‘good plot’ and one ‘bad plot’. Essentially you will first make a good plot, and then break all the rules of data viz and ruin it. For the bad map you must specify two things that are wrong with it (e.g., it is not color-blind friendly, jumbled labels, wrong plot for the job, poor legend or axis descriptions, etc.) Be as ‘poorly’ creative as you want!\n\nGood Plot\nggplot(data = penguins, aes(x = species, y = flipper_length_mm)) + geom_boxplot(aes(color = species), width = 0.3) + geom_jitter(aes(color = species)) + labs(title = “Penguins Species and Flipper Length”, x = “Species”, y = “Flipper Length (mm)”) + theme_stata()\n\nBad Plot\nimg &lt;- jpeg::readJPEG(\"ClownCat.jpg\")\npenguins$cat &lt;- factor(penguins$species, labels = c(\"toast\", \"pop\", \"lil_bub\"))\nggplot(penguins, aes(body_mass_g, flipper_length_mm)) +\n  background_image(img) +\n geom_cat(aes(cat = cat), size = 1.24) +\n  labs(title = \"YIKES IN THE YARD IT'S CATS\", x = \"Heckin' Cats\", y = \"More Cats\") +\n  theme(plot.title = element_text(face = \"bold\", size = 20, color = \"red\"), axis.title.x = element_text(face = \"italic\", color = \"orange\"), axis.title.y = element_text(face = \"italic\", color = \"purple\"))\n\n\nGeo Spacial Map Project: Put your spatial data visualization skills to the test! Create the most compelling, informative, or creative map using the techniques from this course."
+  },
+  {
+    "objectID": "about.html#about-me",
+    "href": "about.html#about-me",
+    "title": "Seirra Swanson",
+    "section": "",
+    "text": "As a steward of the environment and a data driven Sustainability Strategy Manager and Ecosystem Science and Sustainability student I work towards turning complex data for Greenhouse Gases, Life cycle Analysis and ESG into insights for businesses to achieve sustainable goals. I combine triple bottom line business insights with quantitative environmental impacts, to set baselines and achieve real goals.\nI have hands on experience in carbon accounting and sustainable business standards such as the B-Corp V2 standards. I am always looking for opportunities to grow my knowledge in corporate sustainability and environmental policies.\n\nCurrently: Working at Leapin’ Lizard Labels in Fort Collins, where I lead greenhouse gas inventories, emissions reduction planning, and sustainability reporting, while completing my graduate degree."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "Seirra Swanson",
+    "section": "Education",
+    "text": "Education\nColorado State University, Fort Collins CO | PSM Ecosystem Science and Sustainability | August 2026 - May 2028\nColorado State University, Fort Collins CO | Carbon Management Graduate Certificate | August 2025 - May 2026\nColorado State University, Fort Collins CO | Bachelors of Fine Art, Electronic Art | August 2017 - May 2021"
+  },
+  {
+    "objectID": "Projects.html#life-cycle-analysis---comparative-analysis",
+    "href": "Projects.html#life-cycle-analysis---comparative-analysis",
+    "title": "Projects",
+    "section": "Life Cycle Analysis - Comparative Analysis",
+    "text": "Life Cycle Analysis - Comparative Analysis\n![](Final Report - Seirra Swanson.pdf)"
+  },
+  {
+    "objectID": "Resume.html#regulatory-compliance-certificate-experience",
+    "href": "Resume.html#regulatory-compliance-certificate-experience",
+    "title": "Resume",
+    "section": "Regulatory Compliance Certificate Experience",
+    "text": "Regulatory Compliance Certificate Experience\n\nColorado Green Business Network (CGBN), Silver Recognized Organization: Sustainability Manager, 2022 to present\nLeapin’ Lizard Labels, Certified B Corporation: Sustainability Manager, 2026 to present"
+  },
+  {
+    "objectID": "Projects.html#section",
+    "href": "Projects.html#section",
+    "title": "Projects",
+    "section": "",
+    "text": "## Leapin' Lizard Labels\n\n### Carbon Reduction: 50% by 2030\n\nLeapin' Lizard Labels is aligned with the Paris Agreement and committed to net-zero emissions by 2050, with a 50% reduction by 2030.\n\n- **Carbon Neutral shipping for all UPS orders**, starting early 2026\n  - Downstream transportation and distribution accounted for 764.593 mt CO2e in 2025\n  - We anticipate this change will reduce downstream emissions by 15% to 20%\n\n    ![2025 emissions chart](images/Emissions%20Chart.png)\n\n### 2025 Environmental Sustainability Report\n\n```{=html}\n&lt;div class=\"pdf-actions\"&gt;\n  &lt;a class=\"btn btn-primary\" href=\"SustainabilityReportSmall.pdf\" download&gt;Download the 2025 report&lt;/a&gt;\n  &lt;a class=\"btn btn-outline-forest\" href=\"SustainabilityReportSmall.pdf\" target=\"_blank\" rel=\"noopener\"&gt;Open full screen&lt;/a&gt;\n&lt;/div&gt;\n\n&lt;div class=\"pdf-embed pdf-tall\"&gt;\n  &lt;iframe src=\"SustainabilityReportSmall.pdf#view=FitH\" title=\"2025 Environmental Sustainability Report (PDF)\" loading=\"lazy\"&gt;&lt;/iframe&gt;\n&lt;/div&gt;\n\n&lt;p class=\"pdf-fallback\"&gt;Can't see the preview on your device? &lt;a href=\"SustainabilityReportSmall.pdf\"&gt;Open the report directly&lt;/a&gt;.&lt;/p&gt;\n```\n\n## Fun Intro to R Class Projects\n\n**Good Plot Bad Plot Details:** Use anything you've learned today, in previous lessons and additional resources (if you want) to make two plots. One \"good plot\" and one \"bad plot.\" Essentially you will first make a good plot, and then break all the rules of data viz and ruin it. For the bad map **you must specify two things** that are wrong with it (e.g., it is not color-blind friendly, jumbled labels, wrong plot for the job, poor legend or axis descriptions, etc.) Be as \"poorly\" creative as you want!\n\n**Good Plot**\n\n```r\nggplot(data = penguins, aes(x = species, y = flipper_length_mm)) + geom_boxplot(aes(color = species), width = 0.3) + geom_jitter(aes(color = species)) + labs(title = \"Penguins Species and Flipper Length\", x = \"Species\", y = \"Flipper Length (mm)\") + theme_stata()\n```\n\n![Good plot: penguin flipper length by species](images/clipboard-495172687.png)\n\n**Bad Plot**\n\n```r\nimg &lt;- jpeg::readJPEG(\"ClownCat.jpg\")\npenguins$cat &lt;- factor(penguins$species, labels = c(\"toast\", \"pop\", \"lil_bub\"))\nggplot(penguins, aes(body_mass_g, flipper_length_mm)) +\n  background_image(img) +\n  geom_cat(aes(cat = cat), size = 1.24) +\n  labs(title = \"YIKES IN THE YARD IT'S CATS\", x = \"Heckin' Cats\", y = \"More Cats\") +\n  theme(plot.title = element_text(face = \"bold\", size = 20, color = \"red\"), axis.title.x = element_text(face = \"italic\", color = \"orange\"), axis.title.y = element_text(face = \"italic\", color = \"purple\"))\n```\n\n![Bad plot example](images/clipboard-3160927793.png)\n\n**Geo Spatial Map Project:** Put your spatial data visualization skills to the test! Create the most compelling, informative, or creative map using the techniques from this course.\n\nYour map must include:\n\n1.  **At least two** spatial datasets. **At least ONE of these must be something we did not use in this week's lesson** (but they can be modifications of data we have used in the Geospatial lesson). You have been introduced to multiple packages in these lessons that you can retrieve spatial data from (tigris, elevatr, rgbif, soilDB) and there are many more. We also have a link in the Resources section with some additional geospatial databases. You can also search online for other spatial datasets, or use some from your own research! If there is a specific dataset you want to find, your instructors can help guide you to those resources.\n\n2.  **A clear title** that describes what the map shows.\n\n3.  **A legend**\n\n4.  The vital **cartographic elements**:\n\n    - Scale bar\n    - North arrow/compass\n    - Credits/data source\n\n5.  Must be a **static** map\n\n![Example geospatial map](images/MapChallenge.jpg)"
+  },
+  {
+    "objectID": "index1.html",
+    "href": "index1.html",
+    "title": "Seirra Swanson",
+    "section": "",
+    "text": "I combine greenhouse gas accounting, life cycle analysis, and ESG reporting to help organizations set honest baselines and reach measurable goals.\nView my resume Explore my projects"
+  },
+  {
+    "objectID": "index1.html#what-i-do",
+    "href": "index1.html#what-i-do",
+    "title": "Seirra Swanson",
+    "section": "What I Do",
+    "text": "What I Do\n\n\nCarbon Accounting\nScope 1, 2, and 3 greenhouse gas inventories built on the GHG Protocol, from raw activity data to CO2 equivalencies.\n\n\nLife Cycle Analysis\nISO 14040 studies that trace environmental impacts from material extraction through manufacturing, using OpenLCA and ecoinvent.\n\n\nStrategy and Reporting\nEmissions reduction pathways, supplier engagement, and annual impact reports that communicate progress to stakeholders clearly."
+  },
+  {
+    "objectID": "index1.html#featured-work",
+    "href": "index1.html#featured-work",
+    "title": "Seirra Swanson",
+    "section": "Featured Work",
+    "text": "Featured Work\n\n\n2025 Sustainability Report\nCarbon neutral shipping, a plastic packaging reduction plan, and a cradle-to-gate life cycle inventory for Leapin’ Lizard Labels.\nRead the report\n\n\nCarbon Reduction Roadmap\nA 50% emissions reduction target by 2030, on a path to net zero by 2050 in line with the Paris Agreement.\nSee the roadmap"
+  },
+  {
+    "objectID": "index1.html#lets-connect",
+    "href": "index1.html#lets-connect",
+    "title": "Seirra Swanson",
+    "section": "Let’s Connect",
+    "text": "Let’s Connect\nI’m always glad to talk about carbon accounting, life cycle work, or sustainability strategy.\nEmail me LinkedIn GitHub"
+  },
+  {
+    "objectID": "about.html#interests",
+    "href": "about.html#interests",
+    "title": "Seirra Swanson",
+    "section": "Interests",
+    "text": "Interests\n\nCarbon Management Data Visualization Ecology R Programming Conservation Entomology"
+  },
+  {
+    "objectID": "about.html#box-1",
+    "href": "about.html#box-1",
+    "title": "Seirra Swanson",
+    "section": "Box 1",
+    "text": "Box 1\nText for the first box goes here."
+  },
+  {
+    "objectID": "about.html#box-2",
+    "href": "about.html#box-2",
+    "title": "Seirra Swanson",
+    "section": "Box 2",
+    "text": "Box 2\nText for the second box goes here."
+  },
+  {
+    "objectID": "about.html#core-strengths",
+    "href": "about.html#core-strengths",
+    "title": "Seirra Swanson",
+    "section": "Core Strengths",
+    "text": "Core Strengths\n- **Carbon accounting:** Scope 1, 2, and 3 inventories following the GHG Protocol, including unit conversions and CO2 equivalencies\n- **Life cycle assessment:** ISO 14040 studies using OpenLCA and the ecoinvent database\n- **Data management and analysis:** Organizing and auditing data from many sources in Excel, Google Sheets, and R\n- **Compliance and standards:** Auditing operations against B Corp and Colorado Green Business Network requirements\n- **Communication:** Translating technical findings into clear, actionable insights for teams, clients, and the public"
+  },
+  {
+    "objectID": "Resume.html#core-strengths",
+    "href": "Resume.html#core-strengths",
+    "title": "Resume",
+    "section": "",
+    "text": "Carbon Accounting: Scope 1, 2, and 3 inventories following the GHG Protocol, including unit conversions and CO2 equivalencies\nLife Cycle Analysis: ISO 14040 studies using OpenLCA and the ecoinvent database\nData Management and Analysis: Organizing and auditing data from many sources in Excel, Google Sheets, and R\nCompliance and Standards: Auditing operations against B Corp and Colorado Green Business Network requirements\nCommunication: Translating technical findings into clear, actionable insights for teams, clients, and the public"
   }
 ]

@@ -1,12 +1,23 @@
 ---
 title: "Resume"
-
-{{< pdf file="assets/Seirra_Swanson_Resume.pdf" width="100%" height="600px" download-link="true" >}}
-
-  template: jolla
-  links:
-    - icon: file-earmark-pdf
-      text: Resume
-      href: Seirra_Swanson_Resume.pdf
+subtitle: "Carbon Management | Sustainability Strategy Manager | Ecosystem Science"
+format:
+  html:
+    css: styles.css
 ---
 
+## Core Strengths 
+
+- **Carbon Accounting**: Scope 1, 2, and 3 inventories following the GHG Protocol, including unit conversions and CO2 equivalencies
+
+- **Life Cycle Analysis**: ISO 14040 studies using OpenLCA and the ecoinvent database
+
+- **Data Management and Analysis:** Organizing and auditing data from many sources in Excel, Google Sheets, and R
+
+- **Compliance and Standards:** Auditing operations against B Corp and Colorado Green Business Network requirements
+
+- **Communication:** Translating technical findings into clear, actionable insights for teams, clients, and the public
+
+<iframe src="Seirra_Swanson_Resume.pdf" width="100%" height="800px">
+
+</iframe>

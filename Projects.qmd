@@ -1,0 +1,64 @@
+---
+title: "Projects"
+format:
+  html:
+    css: styles.css
+---
+
+## Leapin Lizard Labels Projects
+
+::: {.callout-highlight}
+**Carbon Reduction 50% by 2030:** Leapin' Lizard labels in accordance to the Paris Agreement goals is committed to net zero by 2050 with a 50% reduction by 2030.
+:::
+- Net Zero shipping for all UPS shipments
+
+  - Downstream transportation and distribution accounted for 764.593 mt CO2e in 2025
+
+  - We anticipate this change will reduce downstream emissions by 15% to 20%
+
+    ![](images/Emissions Chart.png)
+
+### LLL 2025 Sustainability Report:
+
+**Report Highlights** 
+::: {.interests-container}
+
+[Net Zero by 2050]{.interest-pill}
+[Reducing Plastic Packaging]{.interest-pill}
+[Material Assessments of all Products]{.interest-pill}
+[Living Wages for Employees]{.interest-pill}
+[Stakeholder Engagement]{.interest-pill}
+
+<iframe src="SustainabilityReportSmall.pdf" width="100%" height="800px">
+
+</iframe>
+
+## Fun Intro to R Class Projects
+
+::: {.callout-highlight}
+**Good Plot Bad Plot Details:** Use anything you’ve learned today, in previous lessons and additional resources (if you want) to make two plots. One ‘good plot’ and one ‘bad plot’. Essentially you will first make a good plot, and then break all the rules of data viz and ruin it. For the bad map **you must specify two things** that are wrong with it (e.g., it is not color-blind friendly, jumbled labels, wrong plot for the job, poor legend or axis descriptions, etc.) Be as ‘poorly’ creative as you want!
+:::
+**Good Plot**
+
+ggplot(data = penguins, aes(x = species, y = flipper_length_mm)) + geom_boxplot(aes(color = species), width = 0.3) + geom_jitter(aes(color = species)) + labs(title = "Penguins Species and Flipper Length", x = "Species", y = "Flipper Length (mm)") + theme_stata()
+
+![](images/clipboard-495172687.png)
+
+**Bad Plot**
+
+```         
+img <- jpeg::readJPEG("ClownCat.jpg")
+penguins$cat <- factor(penguins$species, labels = c("toast", "pop", "lil_bub"))
+ggplot(penguins, aes(body_mass_g, flipper_length_mm)) +
+  background_image(img) +
+ geom_cat(aes(cat = cat), size = 1.24) +
+  labs(title = "YIKES IN THE YARD IT'S CATS", x = "Heckin' Cats", y = "More Cats") +
+  theme(plot.title = element_text(face = "bold", size = 20, color = "red"), axis.title.x = element_text(face = "italic", color = "orange"), axis.title.y = element_text(face = "italic", color = "purple"))
+```
+
+![](images/clipboard-3160927793.png){alt="Geo spacial Map Project: Put your spatial data visualization skills to the test! Create the most compelling, informative, or creative map using the techniques from this course."}
+
+::: {.callout-highlight}
+**Geo Spacial Map Project:** Put your spatial data visualization skills to the test! Create the most compelling, informative, or creative map using the techniques from this course.
+:::
+![](images/MapChallenge.jpg)

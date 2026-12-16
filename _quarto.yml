@@ -1,17 +1,27 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - "*.pdf"
 
 website:
   title: "Seirra Swanson"
   navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
-      - Blog.qmd
-      - Resume.qmd
-      
+    background: "#1f4e3d"
+    right:
+      - text: About
+        href: about.qmd
+      - text: Projects
+        href: Projects.qmd
+      - text: Resume
+        href: Resume.qmd
+      - icon: github
+        href: https://github.com/spswanson
+
+  page-footer:
+    background: "#1f4e3d"
+    left: "Published 2026, Seirra Swanson"
+    right: "This website is built with {{< fa heart title = \"a heart\" >}}, [{{< fa brands github title=\"GitHub octocat logo\" >}}](https://github.com/spswanson){target=_blank}, [{{< fa brands r-project title=\"R Project\" >}}](https://www.r-project.org/about.html){target=_blank} and [Quarto](https://quarto.org/){target=_blank}"
 
 format:
   html:
@@ -20,6 +30,8 @@ format:
       - brand
     css: styles.css
     toc: true
-
+    toc-title: "On this page"
+    smooth-scroll: true
+    code-copy: hover
 
 

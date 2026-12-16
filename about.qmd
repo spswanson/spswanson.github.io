@@ -1,23 +1,55 @@
 ---
-title: "About"
+title: "Seirra Swanson"
+subtitle: "Carbon Management  Sustainability Strategy Manager  Ecosystem Science"
+about:
+  template: trestles
+  image: images/CGBN.jpeg
+  image-width: 15em
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/seirrapswanson/
+    - icon: github
+      text: GitHub
+      href: https://github.com/spswanson
+    - icon: envelope-at
+      text: spaige@colostate.edu
+      href: mailto:spaige@colostate.edu
+      
+format:
+  html:
+    css: styles.css
 ---
 
-# About Me
+## About Me
 
 As a steward of the environment and a data driven Sustainability Strategy Manager and Ecosystem Science and Sustainability student I work towards turning complex data for Greenhouse Gases, Life cycle Analysis and ESG into insights for businesses to achieve sustainable goals. I combine triple bottom line business insights with quantitative environmental impacts, to set baselines and achieve real goals.
 
 I have hands on experience in carbon accounting and sustainable business standards such as the B-Corp V2 standards. I am always looking for opportunities to grow my knowledge in corporate sustainability and environmental policies.
 
-My core competencies are as follows: 
+::: {.callout-highlight}
 
-* Carbon accounting and data management and analysis 
-* Communication of technical information to a variety of stakeholders 
-* Ensuring sustainability standard compliance through auditing and reporting
+**Currently:** Working at Leapin' Lizard Labels in Fort Collins, where I lead greenhouse gas inventories, emissions reduction planning, and sustainability reporting, while completing my graduate degree.
 
-# Education
+:::
 
-Colorado State University, Fort Collins CO | PSM Ecosystem Science and Sustainability | August 2026 - May 2028
+## Interests
 
-Colorado State University, Fort Collins CO | Carbon Management Graduate Certificate | August 2025 - May 2026
+::: {.interests-container}
 
-Colorado State University, Fort Collins CO | Bachelors of Fine Art, Electronic Art | August 2017 - May 2021
+[Carbon Management]{.interest-pill}
+[Data Visualization]{.interest-pill}
+[Ecology]{.interest-pill}
+[R Programming]{.interest-pill}
+[Conservation]{.interest-pill}
+[Entomology]{.interest-pill}
+
+:::
+
+## Education
+
+Colorado State University, Fort Collins CO \| PSM Ecosystem Science and Sustainability \| August 2026 - May 2028
+
+Colorado State University, Fort Collins CO \| Carbon Management Graduate Certificate \| August 2025 - May 2026
+
+Colorado State University, Fort Collins CO \| Bachelors of Fine Art, Electronic Art \| August 2017 - May 2021

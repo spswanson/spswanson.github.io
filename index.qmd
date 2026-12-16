@@ -10,15 +10,13 @@ about:
   - icon: linkedin
     text: LinkedIn
     href: https://www.linkedin.com/in/seirrapswanson/
-  
-    
-   
+  - icon: envelope-at
+    text: spaige@colostate.edu
+format:
+  html:
+    css: styles.css
 ---
 
-Professional Science Masters Student in Ecosystem Science and Sustainability 
+**Professional Science Masters Student** \| Ecosystem Science and Sustainability
 
-Sustainability Coordinator at Leapin' Lizard Labels
-
-
-
-
+**Sustainability Coordinator** \| Leapin' Lizard Labels
